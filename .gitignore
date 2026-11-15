@@ -1,0 +1,21 @@
+# Student documents: never commit these to this public repo
+*.pdf
+*.doc
+*.docx
+*.gsheet
+draft.txt
+working copy.txt
+
+# Windows
+desktop.ini
+Thumbs.db
+~$*
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.tmp
