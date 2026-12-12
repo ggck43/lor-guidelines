@@ -5,6 +5,10 @@
 *.gsheet
 draft.txt
 working copy.txt
+0_draft.txt
+1_workingCopy.txt
+2_body.tex
+3_letter.tex
 
 # Windows
 desktop.ini
