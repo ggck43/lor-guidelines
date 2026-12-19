@@ -29,11 +29,17 @@ Some ideas for what to include:
 - Projects, thesis, or lab work under my supervision, or papers we co-authored. Mention what you did; don't explain the entire methodology. Real stories that show your hard work and determination say more than adjectives.
 - Research output (publications, submissions, papers under review)
 - Club or leadership activities where I was directly involved
+- Internships, industrial training, or relevant professional experiences. Describe your responsibilities, technical contributions, and what you learned
+- Outreach and community service activities, if relevant, particularly educational or STEM-related initiatives
 - Academic achievements or awards
 - Your communication skills, adaptability, and consistency
 - What makes you different from other applicants
 - If your CGPA does not fully reflect your ability, explain why and support it with examples, such as strong thesis work, publications, improvement in later semesters, technical competitions, or independent projects.
 - Only mention facts that I can verify.
+
+For each significant experience, try to explain the context, your responsibilities, what you actually did, and the outcome. Whenever possible, include concrete evidence, such as project results, awards, publications, presentations, or other achievements. If it was a group activity, make your individual contribution clear.
+
+You don't need to cover every item above. Include only experiences relevant to your application and those that provide meaningful evidence of your abilities. Quality and specificity matter more than the number of activities.
 
 University portals also ask me to rate you on qualities like the ones below. Use them as ideas for what to highlight; you don't need to cover all of them or use these words. What matters to me is a real experience that shows the quality, preferably something I saw or was involved in. Skip any you have no real example for; don't stretch.
 
@@ -44,6 +50,7 @@ University portals also ask me to rate you on qualities like the ones below. Use
 - **Leadership:** e.g., leading a thesis group, project team, club, or event
 - **Teamwork:** your role in a group project, paper, or club
 - **Oral expression:** e.g., your thesis defense or a project presentation I evaluated
+- **Written communication:** your ability to communicate technical or research ideas clearly through reports, papers, documentation, or other written work.
 - **Planning and organization**
 - **Self-discipline**
 - **Work ethic**
@@ -51,12 +58,14 @@ University portals also ask me to rate you on qualities like the ones below. Use
 - **Autonomy:** something you learned or took on by yourself without being told each step
 - **Interpersonal skills:** working with peers, juniors, and faculty
 - **Long-term interest in a research career:** what makes it a sustained goal, not just the next step
+- **Academic potential:** your ability to understand challenging concepts, think critically, learn independently, and undertake graduate-level coursework and research.
+- **Professionalism and reliability:** examples demonstrating punctuality, responsibility, consistency, and commitment to your academic or project responsibilities.
 
 ## 4. Tone and style
 
 - Write in a natural, human tone, using clear and direct sentences.
 - Avoid dramatic or exaggerated language and vague adjectives.
-- Back every strong claim (e.g., "excellent" or "outstanding") with a specific example.
+- Back every strong claim (e.g., "excellent" or "outstanding") with a specific example. 
 - Keep facts separate from opinions.
 
 ---
